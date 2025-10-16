@@ -19,7 +19,7 @@ There are 4 different difficulties you can choose from. Whether you're a complet
 
 Here are some of the many achievements you can collect in this game, just to name a few:
 
-- Speedrunner: Complete the game in any difficulty in less than 35 seconds.
-- Extremist: Complete the game in Extreme Mode without making a single mistake.
-- I Can Do This All Day: Complete every difficulty without making a single mistake.
-- Perfectionist: Collect every single achievement.
+- **Speedrunner**: Complete the game in any difficulty in less than 35 seconds.
+- **Extremist**: Complete the game in Extreme Mode without making a single mistake.
+- **I Can Do This All Day**: Complete every difficulty without making a single mistake.
+- **Perfectionist**: Collect every single achievement.
