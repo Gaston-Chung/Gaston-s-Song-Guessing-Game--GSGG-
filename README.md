@@ -1,4 +1,4 @@
-# 🔤 Gaston's Song Guessing Game (GSGG)
+# 🎵 Gaston's Song Guessing Game (GSGG)
 
 GSGG is a song guessing game where 1 random song is chosen from a pool of 50 songs, and a short snippet is played. It's your job to guess which song it is out of 4 provided options. Each game contains 10 songs to guess from. If you get 4 or less songs right, you lose! If you get 5 exactly, you tie with the computer! If you get more than 5, you win!
 
